@@ -1,0 +1,10 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Slicer & temporary export files
+*.gcode
+*.3mf
+*.stl
+*.bak
+*.swp
