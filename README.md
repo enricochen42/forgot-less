@@ -1,11 +1,11 @@
-# Forgot-Less — 3D Printable Enclosures (OpenSCAD)
+# Forgot-Less — 3D Printable Prototype Enclosures (OpenSCAD)
 
-> **Note:** The 3D OpenSCAD models were written by **Gemini**. The technical diagrams were started from a **Gemini** draft and then manually edited and refined.
+> **Note:** This repository contains **hardware prototype** enclosures. The 3D OpenSCAD models were written by **Gemini**. The technical diagrams were started from a **Gemini** draft and then manually edited and refined.
 
-Parametric 3D-printable enclosures developed in OpenSCAD for the **Forgot-Less** hardware ecosystem, optimized for support-free (or minimal build-plate-only support) FDM printing:
+Parametric 3D-printable prototype enclosures developed in OpenSCAD for the **Forgot-Less** hardware ecosystem, optimized for support-free (or minimal build-plate-only support) FDM printing:
 
-1. **Finder (`v92-compact`)** — Two-shell Raspberry Pi 5 enclosure with an externally isolated AM2302/DHT22 sensor pod, ultrasonic sensor, Camera Module 3, PIR sensor, 16x2 I2C LCD, buzzer, and tactile buttons (`cad/finder_case_v92_compact.scad`).
-2. **Smart Tag (`v5`)** — Pocket-sized keychain enclosure for Seeed Studio XIAO nRF52840 (BLE / BLE Sense) with 4x M2 self-tapping screw closure (`cad/smart_tag_xiao_nrf52840_v5.scad`).
+1. **Finder** — Two-shell Raspberry Pi 5 prototype enclosure with an externally isolated AM2302/DHT22 sensor pod, ultrasonic sensor, Camera Module 3, PIR sensor, 16x2 I2C LCD, buzzer, and tactile buttons (`cad/finder_case.scad`).
+2. **Smart Tag** — Pocket-sized keychain prototype enclosure for Seeed Studio XIAO nRF52840 (BLE / BLE Sense) with 4x M2 self-tapping screw closure (`cad/smart_tag_xiao_nrf52840.scad`).
 
 All technical diagrams in `diagrams/` are editable `.drawio.png` files (standard PNG images with embedded Draw.io XML source).
 
@@ -19,22 +19,22 @@ forgot-less/
 ├── assets/
 │   └── indit_logo.jpeg
 ├── cad/
-│   ├── finder_case_v92_compact.scad
-│   └── smart_tag_xiao_nrf52840_v5.scad
+│   ├── finder_case.scad
+│   └── smart_tag_xiao_nrf52840.scad
 └── diagrams/
-    ├── finder_v92_base_shell.drawio.png
-    ├── finder_v92_front_cover.drawio.png
-    ├── smart_tag_v5_case_base.drawio.png
-    └── smart_tag_v5_case_lid.drawio.png
+    ├── finder_base_shell.drawio.png
+    ├── finder_front_cover.drawio.png
+    ├── smart_tag_case_base.drawio.png
+    └── smart_tag_case_lid.drawio.png
 ```
 
 ---
 
-## Part 1: Finder (`v92-compact`)
+## Part 1: Finder
 
 ### 1. Overview and General Specifications
 
-The Finder enclosure (`cad/finder_case_v92_compact.scad`) uses a compact two-shell architecture (rear base shell + front cover) plus a thermally isolated external pod for the environmental sensor, designed for FDM printing with PLA or PETG.
+The Finder prototype enclosure (`cad/finder_case.scad`) uses a compact two-shell architecture (rear base shell + front cover) plus a thermally isolated external pod for the environmental sensor, designed for FDM printing with PLA or PETG.
 
 | Parameter | Value | Notes |
 | :--- | :--- | :--- |
@@ -49,9 +49,9 @@ The Finder enclosure (`cad/finder_case_v92_compact.scad`) uses a compact two-she
 
 ### Technical Diagrams
 
-![Finder v92 Base Shell](diagrams/finder_v92_base_shell.drawio.png)
+![Finder Base Shell](diagrams/finder_base_shell.drawio.png)
 
-![Finder v92 Front Cover](diagrams/finder_v92_front_cover.drawio.png)
+![Finder Front Cover](diagrams/finder_front_cover.drawio.png)
 
 ---
 
@@ -144,7 +144,7 @@ To avoid interfering with the Raspberry Pi 5 PCB and side ports on `+X`, the enc
 
 ### 5. Exportable Parts and Modular Validation Models
 
-Set the `part` variable at the top of `cad/finder_case_v92_compact.scad` to export individual shells, hardware parts, or fast 1:1 test prints that share the exact geometry modules of the full case.
+Set the `part` variable at the top of `cad/finder_case.scad` to export individual shells, hardware parts, or fast 1:1 test prints that share the exact geometry modules of the full case.
 
 #### Main Parts and Hardware
 | `part` Value | Description | Print Orientation / Notes |
@@ -193,9 +193,9 @@ Set the `part` variable at the top of `cad/finder_case_v92_compact.scad` to expo
 
 ---
 
-## Part 2: Smart Tag (`v5`)
+## Part 2: Smart Tag
 
-`cad/smart_tag_xiao_nrf52840_v5.scad` is a compact, support-free FDM keychain enclosure for the **Seeed Studio XIAO nRF52840 (BLE / BLE Sense)** featuring:
+`cad/smart_tag_xiao_nrf52840.scad` is a compact, support-free FDM keychain prototype enclosure for the **Seeed Studio XIAO nRF52840 (BLE / BLE Sense)** featuring:
 
 * **Outer dimensions:** `26.1 x 30.6 x 9.6 mm` (default `extra_bottom_h = 1.2 mm`; increase to `5.5+ mm` with M2x10/12 screws for a LiPo battery).
 * **Closure:** 4x bottom-entry M2 self-tapping screws (`M2x6` default, configurable for `6`, `8`, `10`, or `12 mm`) with automatic counterbore depth adjustment.
@@ -204,6 +204,6 @@ Set the `part` variable at the top of `cad/finder_case_v92_compact.scad` to expo
 
 ### Technical Diagrams
 
-![Smart Tag v5 Case Base](diagrams/smart_tag_v5_case_base.drawio.png)
+![Smart Tag Case Base](diagrams/smart_tag_case_base.drawio.png)
 
-![Smart Tag v5 Case Lid](diagrams/smart_tag_v5_case_lid.drawio.png)
+![Smart Tag Case Lid](diagrams/smart_tag_case_lid.drawio.png)
